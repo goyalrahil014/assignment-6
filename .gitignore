@@ -1,0 +1,32 @@
+# Python specific
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.whl
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Database files
+*.sqlite3
+
+# Environment variables
+.env
+
+# Logs
+*.log
+*.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
